@@ -1,4 +1,7 @@
 ## Hi there 👋
+You can watch the progress of my art here :)
+
+![Project screenshot](/images/1.png)
 
 <!--
 **eririii-bit2/eririii-bit2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
